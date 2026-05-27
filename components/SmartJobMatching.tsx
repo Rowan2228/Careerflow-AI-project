@@ -116,7 +116,7 @@ const SmartJobMatching: React.FC = () => {
           title: job.title || 'Unknown Role',
           company: job.company || 'Unknown Company',
           location: job.location || 'Remote',
-          url: job.apply_url || job.url || '#',
+          url: job.apply_url || job.applyUrl || job['Apply URL'] || job['apply url'] || job.applyUrl || job.apply_link || job.job_url || job.job_link || job.url || job.link || '#',
           score: typeof job.match_score === 'number' ? job.match_score : 
                  (typeof job.score === 'number' ? job.score : 0),
         }))

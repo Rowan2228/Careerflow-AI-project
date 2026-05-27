@@ -2,7 +2,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import { Send, User, Bot, Loader2, X, MessageSquare, Sparkles } from './ui/Icons';
 import { motion, AnimatePresence } from 'framer-motion';
 
-const API_KEY = "-";
+const API_KEY = import.meta.env.VITE_GROQ_API_KEY
 const GROQ_URL = "https://api.groq.com/openai/v1/chat/completions";
 
 interface Message {
