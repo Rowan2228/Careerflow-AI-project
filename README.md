@@ -208,7 +208,9 @@ Our system uses a multi-layered approach:
 ## 📸 Platform Preview
 
 | Smart Job Matching | Dashboard Analytics |
-| --- | --- |
+| <img width="1914" height="1023" alt="Screenshot 2026-05-27 162030" src="https://github.com/user-attachments/assets/45a341b9-b4eb-4e9d-9b04-01c17b4822fe" />
+ | <img width="1918" height="1022" alt="Screenshot 2026-05-27 162053" src="https://github.com/user-attachments/assets/dba9aa53-2b13-4dbd-b0c5-746e078007fb" />
+ |
 |  |  |
 
 ---
