@@ -82,6 +82,7 @@ graph TD
     style I fill:#ff6d5a,stroke:#333,stroke-width:2px
     style K fill:#61dafb,stroke:#333,stroke-width:2px
     style F fill:#ff4444,stroke:#fff,stroke-width:2px
+
 ```
 
 ---
@@ -92,37 +93,37 @@ This project utilizes a comprehensive suite of modern tools and libraries to pro
 
 ### 🅰️ Frontend & Styling
 
-- **Framer Motion**: Powering smooth, high-fidelity animations and transitions.
-- **Lucide React**: Providing a consistent and modern set of vector icons.
-- **React 19**: Utilizing the latest concurrent rendering features for a snappier UI.
-- **React Router Dom**: Managing sophisticated client-side navigation.
-- **Recharts**: Crafting interactive and responsive data visualizations for career growth.
-- **Tailwind CSS**: A utility-first CSS framework for rapid and maintainable styling.
-- **TypeScript**: Ensuring enterprise-grade type safety and developer productivity.
-- **Vite 6**: The next-generation frontend tool for lightning-fast hmr and builds.
+* **Framer Motion**: Powering smooth, high-fidelity animations and transitions.
+* **Lucide React**: Providing a consistent and modern set of vector icons.
+* **React 19**: Utilizing the latest concurrent rendering features for a snappier UI.
+* **React Router Dom**: Managing sophisticated client-side navigation.
+* **Recharts**: Crafting interactive and responsive data visualizations for career growth.
+* **Tailwind CSS**: A utility-first CSS framework for rapid and maintainable styling.
+* **TypeScript**: Ensuring enterprise-grade type safety and developer productivity.
+* **Vite 6**: The next-generation frontend tool for lightning-fast hmr and builds.
 
 ### 🅱️ AI & Processing Hub
 
-- **Groq Cloud**: Providing the world's fastest inference for our AI Career Chatbot.
-- **Google Gemini (GenAI)**: Leveraging advanced LLMs for deep resume analysis and roadmap generation.
-- **jsPDF**: Enabling on-the-fly PDF generation for the Role-Based Resume Builder.
-- **pdfjs-dist**: High-performance PDF parsing to extract text from user-uploaded resumes.
+* **Groq Cloud**: Providing the world's fastest inference for our AI Career Chatbot.
+* **Google Gemini (GenAI)**: Leveraging advanced LLMs for deep resume analysis and roadmap generation.
+* **jsPDF**: Enabling on-the-fly PDF generation for the Role-Based Resume Builder.
+* **pdfjs-dist**: High-performance PDF parsing to extract text from user-uploaded resumes.
 
 ### 🅲️ Backend, ML & Automation
 
-- **Arbeitnow API**: Real-time integration for global job market data.
-- **Docker**: Containerization for consistent deployment of the n8n engine.
-- **FastAPI**: A high-performance Python framework for our Machine Learning microservices.
-- **n8n**: The low-code heart of our automation, connecting user data to live job streams.
-- **Pandas & Scikit-learn**: The backbone of our Fake Job Detection and data analysis models.
-- **Uvicorn**: An ASGI web server implementation for Python.
+* **Arbeitnow API**: Real-time integration for global job market data.
+* **Docker**: Containerization for consistent deployment of the n8n engine.
+* **FastAPI**: A high-performance Python framework for our Machine Learning microservices.
+* **n8n**: The low-code heart of our automation, connecting user data to live job streams.
+* **Pandas & Scikit-learn**: The backbone of our Fake Job Detection and data analysis models.
+* **Uvicorn**: An ASGI web server implementation for Python.
 
 ### 🅳️ Development & Productivity
 
-- **Environment Variables (.env)**: Secure management of sensitive API keys and secrets.
-- **Git & GitHub**: Industry-standard version control and collaborative workflows.
-- **npm**: Robust package management for the extensive JavaScript ecosystem.
-- **Postman**: Used for rigorous API testing and webhook validation.
+* **Environment Variables (.env)**: Secure management of sensitive API keys and secrets.
+* **Git & GitHub**: Industry-standard version control and collaborative workflows.
+* **npm**: Robust package management for the extensive JavaScript ecosystem.
+* **Postman**: Used for rigorous API testing and webhook validation.
 
 ---
 
@@ -130,9 +131,9 @@ This project utilizes a comprehensive suite of modern tools and libraries to pro
 
 ### 1. Prerequisites
 
-- Node.js (v18+)
-- n8n (Local or Cloud)
-- Python 3.9+ (For ML modules)
+* Node.js (v18+)
+* n8n (Local or Cloud)
+* Python 3.9+ (For ML modules)
 
 ### 2. Installation & Setup
 
@@ -140,11 +141,12 @@ This project utilizes a comprehensive suite of modern tools and libraries to pro
 
 ```bash
 # Clone the repository
-git clone https://github.com/Ashwin-tech-N/AI-Career-Navigation-.git
-cd AI-Career-Navigation-
+git clone [https://github.com/Rowan2228/Careerflow-AI-project.git](https://github.com/Rowan2228/Careerflow-AI-project.git)
+cd Careerflow-AI-project
 
 # Install frontend dependencies
 npm install
+
 ```
 
 #### Backend Setup
@@ -157,6 +159,7 @@ cd backend
 
 # Install Python dependencies
 pip install -r requirements.txt
+
 ```
 
 ### 3. Environment Configuration
@@ -166,6 +169,7 @@ Create a `.env` file in the project root:
 ```env
 VITE_GROQ_API_KEY=your_groq_api_key_here
 VITE_N8N_WEBHOOK_URL=http://localhost:5678/webhook/job-match
+
 ```
 
 ### 4. Running the Application
@@ -178,6 +182,7 @@ You need to run both the frontend and backend servers.
 cd backend
 python app.py
 # The backend will start on http://localhost:8000
+
 ```
 
 **Terminal 2 (Frontend - React/Vite):**
@@ -185,6 +190,7 @@ python app.py
 ```bash
 npm run dev
 # The frontend will start on http://localhost:5173
+
 ```
 
 ---
@@ -193,27 +199,31 @@ npm run dev
 
 Our system uses a multi-layered approach:
 
-1.  **URL Analysis**: Checks TLDs, keyword spoofing, and domain age.
-2.  **Metadata Check**: Verifies company reputations and email domains.
-3.  **Pattern Matching**: Detects "Too-Good-To-Be-True" salary offers and suspicious requirements.
+1. **URL Analysis**: Checks TLDs, keyword spoofing, and domain age.
+2. **Metadata Check**: Verifies company reputations and email domains.
+3. **Pattern Matching**: Detects "Too-Good-To-Be-True" salary offers and suspicious requirements.
 
 ---
 
 ## 📸 Platform Preview
 
-|                                      Smart Job Matching                                       |                                      Dashboard Analytics                                      |
-| :-------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------: |
-| ![Job Match](https://github.com/user-attachments/assets/306b6be4-dcc7-4d40-9774-d6ffc2648876) | ![Dashboard](https://github.com/user-attachments/assets/bfa8a4fd-b2a7-466a-a803-2282855ec689) |
+| Smart Job Matching | Dashboard Analytics |
+| --- | --- |
+|  |  |
 
 ---
 
 ## 👨‍💻 Author & Contributions
 
-**Maintained by Ashwin**
-Full-stack developer | AI Automation Specialist
+**Maintained by Rowan**
+Full-stack Developer | AI Automation Engineer
 
 ---
 
 ## 📄 License
 
 Distributed under the **MIT License**. See `LICENSE` for more information.
+
+```
+
+```
